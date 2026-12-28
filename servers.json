@@ -1,7 +1,8 @@
 {
   "servers": [
     {
-      "url": "https://my-anisette2.onrender.com"
+      "name": "longtancold",
+      "address": "https://my-anisette2.onrender.com"
     }
   ]
 }
